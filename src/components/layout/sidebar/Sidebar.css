@@ -1,0 +1,22 @@
+#sidebar{
+    width: 280px;
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    /* background-color: #013820; */
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    transition: all .3s ease-in-out;
+}
+@media screen and (max-width: 991.98px) {
+    #sidebar{
+        left: -285px;
+    }
+    #sidebar-toggle:checked ~ #sidebar{
+        left: 0px;
+    }
+}
